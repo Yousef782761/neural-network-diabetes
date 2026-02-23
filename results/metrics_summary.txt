@@ -1,0 +1,15 @@
+PIMA INDIANS DIABETES - MODEL METRICS
+=======================================
+Test Accuracy: 0.7013
+Test Loss:     0.5158
+
+Class 1 (Diabetes) Metrics:
+Precision: 0.5769
+Recall:    0.5556
+F1-Score:  0.5660
+
+Confusion Matrix:
+True Negatives:  78
+False Positives: 22
+False Negatives: 24
+True Positives:  30
